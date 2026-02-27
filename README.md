@@ -90,3 +90,6 @@ construire le projet,
 - [+] SEO complet
 - [+] Accessibilité vérifiée
 - [+] README complété
+
+#video et photos trop grandes pour github 
+
